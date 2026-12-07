@@ -73,7 +73,7 @@ inputs:
       - SOURCE_DETAIL
     dsd: 'LocalRegistry.xml'
     import_codes: true
- - class: InputYamlMeta
+  - class: InputYamlMeta
     path_pattern: custom-config/*-*.yml
     git: false 
   - class: InputWordMeta
