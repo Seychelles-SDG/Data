@@ -59,6 +59,20 @@ inputs:
     request_params: 
       headers: 
         User-Agent: Open-SDG-Build-1 
+  #  for data in local xml (SDMX) files 
+  - class: InputSdmxMl_Multiple
+    path_pattern: data/*.xml
+  #  dimension_map:
+  #    REF_AREA|[COUNTRY CODE]: ''
+    drop_dimensions:
+      - FREQ
+      - REPORTING_TYPE
+      - NATURE
+      - TIME_COVERAGE
+      - COMMENT_OBS
+      - SOURCE_DETAIL
+    dsd: 'LocalRegistry.xml'
+    import_codes: true
   - class: InputWordMeta
     path_pattern: meta/*-*.docm
   - class: InputYamlMeta
