@@ -1,1 +1,7 @@
-Year,Value
+Year,Sex,Education level,Value
+2020,,Primary education,97.5
+2020,Male,Primary education,97.7
+2020,Female,Primary education,97.4
+2020,,Upper secondary education,84.3
+2020,Male,Upper secondary education,85.8
+2020,Female,Upper secondary education,83.0
